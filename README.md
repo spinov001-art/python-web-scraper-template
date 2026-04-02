@@ -161,6 +161,15 @@ docker run -v $(pwd)/output:/app/output my-scraper --url "https://example.com"
 - 📝 [Dev.to](https://dev.to/spinov001) (480+ articles)
 - 💼 **Need a custom scraper?** → [spinov001-art.github.io](https://spinov001-art.github.io) | Spinov001@gmail.com
 
+
+---
+
+## Need Custom Data Solution?
+
+I build custom scrapers, data pipelines, and automation tools — delivered in **48 hours for $250 flat rate.**
+
+**Reply by Friday for a priority slot** — email [spinov001@gmail.com](mailto:spinov001@gmail.com) or browse [88+ ready-made scrapers](https://apify.com/knotless_cadence)
+
 ## License
 
 MIT
