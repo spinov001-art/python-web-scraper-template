@@ -159,7 +159,7 @@ docker run -v $(pwd)/output:/app/output my-scraper --url "https://example.com"
 
 - 🔗 [GitHub](https://github.com/spinov001-art) (285+ repos)
 - 📝 [Dev.to](https://dev.to/spinov001) (480+ articles)
-- 💼 **Need a custom scraper?** → [spinov001-art.github.io](https://spinov001-art.github.io) | Spinov001@gmail.com
+- 💼 **Need a custom scraper?** → [spinov001-art.github.io](https://github.com/spinov001-art) | Spinov001@gmail.com
 
 
 ---
